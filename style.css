@@ -1,0 +1,21 @@
+body {
+    background-color: #84f381;
+    font-family: Arial, sans-serif;
+}
+
+#MitoseTitulo {
+    text-align: top;
+    text-align: center;
+}
+#Assunto1 {
+    background-color: #f3f3f3;
+    width: 300px;
+    height: 500px;
+    border-radius: 10px;
+    
+}
+#MitoseTexto {
+    text-align: justify;
+    font-size: 20px;
+    padding: 20px
+}
